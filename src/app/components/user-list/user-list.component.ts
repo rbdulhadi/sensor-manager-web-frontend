@@ -29,7 +29,6 @@ import { UserDTO, Role } from '../../models/user.model';
             <tr>
               <th>ID</th>
               <th>Username</th>
-              <th>Email</th>
               <th>Role</th>
               <th>Actions</th>
             </tr>
@@ -38,7 +37,6 @@ import { UserDTO, Role } from '../../models/user.model';
             <tr *ngFor="let user of users">
               <td>{{ user.id }}</td>
               <td>{{ user.username }}</td>
-              <td>{{ user.email }}</td>
               <td>
                 <span class="badge" [class.badge-readonly]="user.role === 'READ_ONLY'" [class.badge-readwrite]="user.role === 'READ_WRITE'">
                   {{ user.role }}

@@ -36,23 +36,6 @@ import { User, Role } from '../../models/user.model';
             </div>
           </div>
 
-          <div class="form-group">
-            <label for="email">Email *</label>
-            <input
-              type="email"
-              id="email"
-              class="form-control"
-              formControlName="email"
-              required
-            />
-            <div *ngIf="userForm.get('email')?.hasError('required') && userForm.get('email')?.touched" class="alert alert-error" style="margin-top: 0.5rem; padding: 0.5rem;">
-              Email is required
-            </div>
-            <div *ngIf="userForm.get('email')?.hasError('email') && userForm.get('email')?.touched" class="alert alert-error" style="margin-top: 0.5rem; padding: 0.5rem;">
-              Please enter a valid email
-            </div>
-          </div>
-
           <div class="form-group" *ngIf="!isEditMode">
             <label for="password">Password *</label>
             <input
@@ -118,7 +101,6 @@ export class UserFormComponent implements OnInit {
   ) {
     this.userForm = this.fb.group({
       username: ['', Validators.required],
-      email: ['', [Validators.required, Validators.email]],
       password: [''],
       role: ['', Validators.required]
     });
@@ -143,7 +125,6 @@ export class UserFormComponent implements OnInit {
         next: (user) => {
           this.userForm.patchValue({
             username: user.username,
-            email: user.email,
             role: user.role
           });
         },
@@ -163,7 +144,6 @@ export class UserFormComponent implements OnInit {
       
       const userData: User = {
         username: formValue.username,
-        email: formValue.email,
         role: formValue.role
       };
 
