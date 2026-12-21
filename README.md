@@ -155,7 +155,7 @@ The application uses JWT (JSON Web Token) authentication. After successful login
 
 - Angular 18
 - TypeScript
-- Chart.js & ng2-charts (for data visualization)
+- Chart.js (for data visualization)
 - RxJS (for reactive programming)
 - CSS3 (for styling)
 

@@ -63,7 +63,7 @@ The built files will be in `dist/sensor-manager-web-frontend/` directory. You ca
 - Ensure the backend authentication endpoint is working
 
 ### Chart Not Displaying
-- Ensure Chart.js and ng2-charts are properly installed
+- Ensure Chart.js is installed (`npm install`)
 - Check browser console for any JavaScript errors
 - Verify that measurement data exists for the selected sensor and time range
 
