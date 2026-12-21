@@ -28,7 +28,7 @@ A modern Angular single-page application for managing sensors, measurements, and
 - **User Management** (20%):
   - Display all users
   - Create new users
-  - Edit existing users (username, email, role, password)
+  - Edit existing users (change their role; username and password are set when the user is created)
   - Set user permissions (roles)
   - Delete users
   - Only accessible to Read-Write users
